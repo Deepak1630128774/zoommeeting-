@@ -1,0 +1,4 @@
+# Minimal requirements for Python 3.14 (Zoom-only mode, no file upload)
+streamlit>=1.31.0
+requests>=2.31.0
+python-dotenv>=1.0.0
